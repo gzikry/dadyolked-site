@@ -5,19 +5,19 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>DadYolked — Privacy Policy</title>
-  <meta name="description" content="How DadYolked handles information on the iPhone app and dadyolked.com: on-device storage, optional iCloud sharing, and Crashlytics diagnostics. The website does not use analytics." />
+  <meta name="description" content="How DadYolked handles information on the iPhone app and dadyolked.com: on-device storage, optional iCloud sharing, Crashlytics diagnostics, and Google Analytics 4 on the website." />
   <link rel="canonical" href="https://dadyolked.com/privacy/" />
   <meta property="og:site_name" content="DadYolked">
   <meta property="og:type" content="website">
   <meta property="og:title" content="DadYolked — Privacy Policy">
-  <meta property="og:description" content="How DadYolked handles information on the iPhone app and dadyolked.com: on-device storage, optional iCloud sharing, and Crashlytics diagnostics. The website does not use analytics.">
+  <meta property="og:description" content="How DadYolked handles information on the iPhone app and dadyolked.com: on-device storage, optional iCloud sharing, Crashlytics diagnostics, and Google Analytics 4 on the website.">
   <meta property="og:url" content="https://dadyolked.com/privacy/">
   <meta property="og:image" content="https://dadyolked.com/assets/dadyolked-social-card-92fba44.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="DadYolked — Privacy Policy">
-  <meta name="twitter:description" content="How DadYolked handles information on the iPhone app and dadyolked.com: on-device storage, optional iCloud sharing, and Crashlytics diagnostics. The website does not use analytics.">
+  <meta name="twitter:description" content="How DadYolked handles information on the iPhone app and dadyolked.com: on-device storage, optional iCloud sharing, Crashlytics diagnostics, and Google Analytics 4 on the website.">
   <meta name="twitter:image" content="https://dadyolked.com/assets/dadyolked-social-card-92fba44.png">
   <script type="application/ld+json">
 {
@@ -184,7 +184,19 @@ main > section > .table-wrap > table{max-width:100%}
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-92fba44.png">
 <link rel="manifest" href="/site.webmanifest">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6KPQ2FWWSL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6KPQ2FWWSL', {
+      anonymize_ip: true,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  </script>
+  <script src="/assets/ga-events.js" defer></script>
 <link rel="stylesheet" href="/assets/fit.css">
 </head>
 <body>
@@ -196,14 +208,14 @@ main > section > .table-wrap > table{max-width:100%}
     <p class="lead">This privacy policy covers both <strong>dadyolked.com</strong> and the <strong>DadYolked iOS app</strong>, available on the App Store. DadYolked is built to be local-first and private by design.</p>
 
     <div class="card">
-      <p><strong>Last updated:</strong> November 17, 2026</p>
+      <p><strong>Last updated:</strong> December 1, 2026</p>
 
     <div class="callout">
         <p><strong>v1.1:</strong> Ask DadYolked is free. It runs entirely on the iPhone, using Apple’s on-device model when the phone supports it, and a built-in library on the device when it does not. No assistant data goes to any AI service. Optional DadWingman is $39.99 per year or $4.99 per month, with a 1-week free trial, billed and managed in Apple ID Settings. Apple processes the charge. DadYolked does not receive your payment card. Optional partner sync is a private iCloud CKShare for allowlisted baby care logs only.</p>
     </div>
 
       <div class="callout">
-        <p><strong>The short version:</strong> DadYolked is local-first. Family records stay on your iPhone in on-device storage unless you export them or turn on optional private iCloud shared care. That share uses Apple’s CKShare and only the allowlisted baby workspace: feeds, diapers, sleep, medicine, and growth. DadYolked does not read Apple Health or HealthKit. Private dad check-ins, journals, mood logs, and Assistant memory never leave your device. The app sends crash diagnostics to Firebase Crashlytics (crash data, performance data, and other diagnostic data, linked to the device, not used for tracking). This website does not use analytics. There are no ads and no data brokers.</p>
+        <p><strong>The short version:</strong> DadYolked is local-first. Family records stay on your iPhone in on-device storage unless you export them or turn on optional private iCloud shared care. That share uses Apple’s CKShare and only the allowlisted baby workspace: feeds, diapers, sleep, medicine, and growth. DadYolked does not read Apple Health or HealthKit. Private dad check-ins, journals, mood logs, and Assistant memory never leave your device. The app sends crash diagnostics to Firebase Crashlytics (crash data, performance data, and other diagnostic data, linked to the device, not used for tracking). This website uses Google Analytics 4, processed by Google LLC, for pageviews and App Store link clicks. That website measurement is separate from Crashlytics. The site tag turns Google signals and ad-personalization signals off, and Google Analytics 4 uses cookies. There are no ads and no data brokers.</p>
       </div>
 
       <h2>1. Who we are</h2>
@@ -251,7 +263,13 @@ main > section > .table-wrap > table{max-width:100%}
         <li>No advertising SDKs, and no sale, rental, or trade of personal data.</li>
         <li>Crashlytics, described above, is diagnostic data linked to the device. It is not used for tracking.</li>
       </ul>
-      <p>This website does not use analytics.</p>
+      <h3>Website analytics</h3>
+      <p>This website, dadyolked.com, uses Google Analytics 4. Google LLC is a processor for that service. It is separate from the Crashlytics diagnostics the iOS app sends. The site does not load advertising tags or ad pixels.</p>
+      <p>Google Analytics 4 uses cookies, for example <em>_ga</em>, to distinguish browsers and sessions. On the website it collects the page URL and path, the page’s published title, the referrer, approximate device and browser information, and an approximate general location derived by Google. A click on an App Store link also sends an app_store_click event with a page and link context token only, such as which button on which page.</p>
+      <p>This website analytics does not collect names, email addresses, payment card numbers, baby-care logs, or the values people type into on-page tools and printable worksheets.</p>
+      <p>Google Analytics 4 anonymizes IP addresses by default, and this site’s tag also sets IP anonymization on. The same tag sets Google signals and ad-personalization signals off for pages on this site. That describes the tag in these pages. It is not a statement about a property-level Google Signals switch in the Analytics admin.</p>
+      <p>As read for this property on December 1, 2026, event data is kept for 2 months and user-level data is kept for 14 months. New activity resets the user-data retention clock.</p>
+      <p>You can opt out with the <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics Opt-out Browser Add-on</a>. Google describes how it handles this data in <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. Questions: <a href="mailto:support@dadyolked.com">support@dadyolked.com</a>.</p>
       <p>DadWingman purchases are processed by Apple. DadYolked does not receive your payment card number. Manage or cancel the subscription in Apple ID Settings. Annual is $39.99 per year and Monthly is $4.99 per month in the US App Store, each with a 1-week free trial. Local prices can differ.</p>
 
       <h2>9. Assistant Q&amp;A and on-device intelligence</h2>
@@ -261,6 +279,7 @@ main > section > .table-wrap > table{max-width:100%}
       <h2>10. Third-party processors</h2>
       <ul>
         <li><strong>Google / Firebase:</strong> crash diagnostics through Crashlytics (crash data, performance data, and other diagnostic data), linked to the device and not used for tracking.</li>
+        <li><strong>Google / Google Analytics 4:</strong> website measurement on dadyolked.com. Page URL and path, the page’s published title, referrer, approximate device and browser information, approximate general location, and App Store link context tokens. Processed by Google LLC. Separate from Crashlytics. See the website analytics section above.</li>
         <li><strong>Apple iCloud / CloudKit:</strong> optional private sync and system storage services.</li>
         <li><strong>Apple MapKit:</strong> hospital and address search suggestions when used.</li>
         <li><strong>Apple Speech Recognition:</strong> voice transcription when used.</li>

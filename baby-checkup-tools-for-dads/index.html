@@ -21,7 +21,19 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-92fba44.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6KPQ2FWWSL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6KPQ2FWWSL', {
+      anonymize_ip: true,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  </script>
+  <script src="/assets/ga-events.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -484,7 +496,7 @@ input.fdate{width:100%;background:var(--card);border:1px solid var(--line);borde
         <article class="card"><h3>It never calls a visit late</h3><p>A passed age reads &ldquo;this age has passed&rdquo;. Not &ldquo;overdue&rdquo;. Not &ldquo;missed&rdquo;. The tool has never seen your calendar, your clinic, or your baby.</p></article>
         <article class="card"><h3>It keeps the source's own shapes</h3><p>The first-week visit is published as a range of days and the one-month visit as a deadline. Flattening both into single dates would have been tidier and less true, so this page does not do it.</p></article>
         <article class="card"><h3>Month-end is clamped, not rolled</h3><p>A baby born on the 31st reaches &ldquo;one month&rdquo; on the last day of the next month, not on a date that has spilled into a third month. Sloppy month arithmetic would quietly shift every later date.</p></article>
-        <article class="card"><h3>Nothing leaves the browser</h3><p>No account, no save, no upload, no network call. Close the tab and the date is gone. The printable sheet exists precisely because nothing is stored.</p></article>
+        <article class="card"><h3>The date you type is not uploaded</h3><p>No account, and nothing you enter is saved or uploaded. Close the tab and the date is gone. The website uses Google Analytics for pageviews; it does not send the date you enter. The printable sheet exists because the date is not stored.</p></article>
         <article class="card"><h3>When to call instead</h3><p>Anything that worries you about your baby &mdash; poor feeding, unusual sleepiness, fever, breathing changes, or a feeling you cannot name &mdash; is a call to your pediatrician or emergency services today. Do not wait for a scheduled date, and do not delay care to use a page.</p></article>
       </div>
     </section>

@@ -142,7 +142,7 @@
           "name": "Does this page or the tool save what I type?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Nothing is saved, nothing is uploaded, there is no account, and the page makes no network requests. Everything is worked out in your browser from what you enter and is gone when you close the tab."
+            "text": "No. Nothing you type is saved or uploaded, and there is no account. Everything is worked out in your browser from what you enter and is gone when you close the tab. The website uses Google Analytics for pageviews; it does not send the values you enter."
           }
         }
       ]
@@ -403,7 +403,19 @@ input.fnum{width:100%;background:var(--card);border:1px solid var(--line);border
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-92fba44.png">
 <link rel="manifest" href="/site.webmanifest">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6KPQ2FWWSL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6KPQ2FWWSL', {
+      anonymize_ip: true,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  </script>
+  <script src="/assets/ga-events.js" defer></script>
 <link rel="stylesheet" href="/assets/fit.css">
 </head>
 <body>
@@ -592,7 +604,7 @@ input.fnum{width:100%;background:var(--card);border:1px solid var(--line);border
         <article class="card"><h3>Should the nipple be full of milk or nearly empty?</h3><p>The published answers genuinely differ. AAP HealthyChildren says &ldquo;Hold the bottle so that milk completely covers the nipple; that way your baby isn&rsquo;t swallowing air.&rdquo; California WIC says the opposite for pace: &ldquo;Hold the bottle in an almost flat position. This position keeps the formula or pumped milk from pouring into your baby&rsquo;s mouth.&rdquo; CDC sits between them: &ldquo;Position the bottle at an angle rather than straight up and down so the milk only comes out when your baby sucks.&rdquo; Each source gives its own reason, and this page reports all three rather than picking one.</p></article>
         <article class="card"><h3>How much should a bottle-fed newborn take?</h3><p>Two AAP HealthyChildren pages publish different figures for the same age bands, so both are shown side by side above. &ldquo;How Often and How Much Should Your Baby Eat?&rdquo; says babies might take half an ounce per feeding for the first day or two, then 1 to 2 ounces at each feeding. &ldquo;Bottle Feeding Basics&rdquo; says newborns may take &ldquo;only 1 to 2 ounces (30&ndash;60 mL) at a time&rdquo; for the first 2 to 3 days, then 2 to 3 ounces every 3 to 4 hours. They even disagree on how long the slow start lasts.</p></article>
         <article class="card"><h3>Is a faster bottle feed a problem?</h3><p>This page does not answer that, and neither source makes it a rule. What AAP publishes is the mechanism: &ldquo;Infants who are bottle feeding may be more likely to overfeed, because drinking from a bottle is faster and may take less effort than breastfeeding&rdquo;, and &ldquo;Infants may not pull away or raise their hands and indicate that they are full, and may keep sucking.&rdquo; The published response is pacing and pausing, not a speed limit. Ask your pediatrician about your baby.</p></article>
-        <article class="card"><h3>Does this page or the tool save what I type?</h3><p>No. Nothing is saved, nothing is uploaded, there is no account, and the page makes no network requests. Everything is worked out in your browser from what you enter and is gone when you close the tab.</p></article>
+        <article class="card"><h3>Does this page or the tool save what I type?</h3><p>No. Nothing you type is saved or uploaded, and there is no account. Everything is worked out in your browser from what you enter and is gone when you close the tab. The website uses Google Analytics for pageviews; it does not send the values you enter.</p></article>
       </div>
     </section>
 

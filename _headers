@@ -1,4 +1,13 @@
 # Content-Type for the extensionless Apple App Site Association file.
 # Honored by static hosts that read _headers (Netlify, Cloudflare Pages).
+#
+# GitHub Pages does not apply this file as a Content-Security-Policy header.
+# Browsers enforce the meta CSP in each HTML file. That policy allows the
+# Google Analytics 4 tag on these hosts only:
+#   https://www.googletagmanager.com
+#   https://www.google-analytics.com
+#   https://*.google-analytics.com
+#   https://*.analytics.google.com
+# It does not allow advertising hosts such as doubleclick.net.
 /.well-known/apple-app-site-association
   Content-Type: application/json

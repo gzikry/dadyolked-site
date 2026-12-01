@@ -184,7 +184,19 @@ main > section > .table-wrap > table{max-width:100%}
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-92fba44.png">
 <link rel="manifest" href="/site.webmanifest">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6KPQ2FWWSL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6KPQ2FWWSL', {
+      anonymize_ip: true,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  </script>
+  <script src="/assets/ga-events.js" defer></script>
 <link rel="stylesheet" href="/assets/fit.css">
 </head>
 <body>
@@ -202,7 +214,7 @@ main > section > .table-wrap > table{max-width:100%}
       </section>
       <section class="card">
         <h2>Privacy policy</h2>
-        <p>v1.1 keeps logs local-first and adds optional private iCloud (CKShare) shared care for allowlisted baby logs: feeds, diapers, sleep, medicine, and growth. DadYolked does not read Apple Health or HealthKit. Private dad check-ins, journals, mood logs, and Ask DadYolked memory stay on the device. The app sends crash diagnostics to Firebase Crashlytics (crash data, performance data, and other diagnostic data, linked to the device, not used for tracking). This website does not use analytics.</p>
+        <p>v1.1 keeps logs local-first and adds optional private iCloud (CKShare) shared care for allowlisted baby logs: feeds, diapers, sleep, medicine, and growth. DadYolked does not read Apple Health or HealthKit. Private dad check-ins, journals, mood logs, and Ask DadYolked memory stay on the device. The app sends crash diagnostics to Firebase Crashlytics (crash data, performance data, and other diagnostic data, linked to the device, not used for tracking). This website uses Google Analytics 4 for pageviews and App Store link clicks. That is separate from Crashlytics, and it does not receive baby-care logs or what you type into a tool.</p>
         <a class="pill ghost" href="/privacy/">Read privacy policy</a>
       </section>
       <section class="card">
