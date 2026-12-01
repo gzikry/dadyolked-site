@@ -51,7 +51,7 @@ site_private_baby_tracker_app_1
 site_tools_wake_window_calculator_2
 ```
 
-These preserve the canonical app ID while making campaigns distinguishable in Apple reporting surfaces that honor `ct` campaign tokens. The campaign query is not sent to Google Analytics.
+These preserve the canonical app ID while making campaigns distinguishable in Apple reporting surfaces that honor `ct` campaign tokens. The campaign query is not sent to Google Analytics 4.
 
 ### `app_store_click`
 
