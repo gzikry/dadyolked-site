@@ -21,7 +21,19 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-92fba44.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6KPQ2FWWSL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6KPQ2FWWSL', {
+      anonymize_ip: true,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  </script>
+  <script src="/assets/ga-events.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -175,7 +187,7 @@
           "name": "Does the checker save or upload anything?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Everything is calculated in the browser. Nothing is saved, nothing is uploaded, there is no account, and the page uses no network requests, browser storage, or analytics."
+            "text": "No. Everything you enter is calculated in the browser. Nothing you type is saved or uploaded, and there is no account. It is gone when you close the tab. The website uses Google Analytics for pageviews; it does not send the values you enter."
           }
         }
       ]
@@ -558,7 +570,7 @@ input.fnum{width:100%;background:var(--card);border:1px solid var(--line);border
         <article class="card"><h3>Should I try gripe water, simethicone, or a probiotic?</h3><p>This page will not recommend a product. What the published guidance says is narrower than the shelf suggests. RCH found herbal 'colic' mixtures such as gripe water and simethicone &ldquo;not effective, possibly harmful&rdquo;, acid suppression medication &ldquo;not effective for infants with physiological reflux, irritability or unsettled behaviours&rdquo;, and spinal manipulation &ldquo;not effective, risk of significant harm&rdquo;. On probiotics, RCH reports emerging evidence for one specific strain in exclusively breastfed babies under 3 months. Anything you give a baby is a decision for your pediatrician, not for a website.</p></article>
         <article class="card"><h3>My baby strains and goes red in the face &mdash; is that the same thing?</h3><p>Probably not. RCH describes it separately: &ldquo;Some babies strain, cry, grunt and go red in the face, before passing soft stools (also known as infant dyschezia). This is a common and self-resolving difficulty in coordinating increased intra-abdominal pressure with relaxation of the pelvic floor required to pass stool.&rdquo; That is a passing-stool difficulty, not the evening crying cluster, and the sources describe it as self-resolving.</p></article>
         <article class="card"><h3>The crying is getting to me. What do I do right now?</h3><p>AAP&rsquo;s instruction, restated whole: place your baby in a safe place, such as a crib or playpen without blankets and stuffed animals, &ldquo;leave the room and let your baby cry alone for about 10 to 15 minutes&rdquo;. If you have not calmed after that, check on your baby but do not pick them up until you feel you have calmed down. The Period of PURPLE Crying says the same thing: &ldquo;If the crying becomes too frustrating, put your infant in a safe place, walk away and take a break for 5-10 minutes.&rdquo; And the rule with no exception, in AAP&rsquo;s own words: &ldquo;it is never safe to shake, throw, hit, slam or jerk any child&mdash;and it never solves the problem!&rdquo;</p></article>
-        <article class="card"><h3>Does the checker save or upload what I type?</h3><p>No. Nothing is saved, nothing is uploaded, there is no account, and the page has no way to send anything anywhere &mdash; it does not use network requests, browser storage, or analytics of any kind. Everything is calculated in your browser from the two dates you enter and is gone when you close the tab.</p></article>
+        <article class="card"><h3>Does the checker save or upload what I type?</h3><p>No. Nothing you type is saved or uploaded, and there is no account. Everything is calculated in your browser from the two dates you enter and is gone when you close the tab. The website uses Google Analytics for pageviews; it does not send the values you enter.</p></article>
       </div>
     </section>
 

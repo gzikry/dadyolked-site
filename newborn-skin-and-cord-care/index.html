@@ -21,7 +21,19 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-92fba44.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6KPQ2FWWSL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6KPQ2FWWSL', {
+      anonymize_ip: true,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  </script>
+  <script src="/assets/ga-events.js" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -148,7 +160,7 @@
           "name": "Does this page or the tool save what I type?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Nothing is saved, nothing is uploaded, there is no account, and the page makes no network requests. The tool does date arithmetic in your browser from the date you enter, and it is gone when you close the tab. It does not assess your baby and it cannot tell you whether anything is normal."
+            "text": "No. Nothing you type is saved or uploaded, and there is no account. The tool does date arithmetic in your browser from the date you enter, and it is gone when you close the tab. It does not assess your baby and it cannot tell you whether anything is normal. The website uses Google Analytics for pageviews; it does not send the values you enter."
           }
         }
       ]
@@ -555,7 +567,7 @@ input.fnum{width:100%;background:var(--card);border:1px solid var(--line);border
         <article class="card"><h3>What temperature should the bath water be?</h3><p>Neither source on this page publishes a bath temperature, and this page does not invent one. What is published is a faucet ceiling and a feel test. AAP HealthyChildren: “The AAP recommends that the hottest temperature at the faucet should be no more than 120 degrees Fahrenheit to help avoid burns.” and “Fill the basin with 2 inches of water that feels warm—not hot—to the inside of your wrist or elbow.” NHS gives the order to fill it: “Run the cold water first and then add hot water. Check it with your wrist or elbow and mix it well so there are no hot patches.”</p></article>
         <article class="card"><h3>How often should a newborn be bathed?</h3><p>AAP HealthyChildren: “Newborns don’t need a bath every day. They rarely sweat or get dirty enough to need a full bath that often.” and “Three baths per week during baby’s first year may be enough.” NHS: “You don’t need to bathe your baby every day. You may prefer to wash their face, neck, hands and bottom instead.” The AAP also publishes the reason it gives for less rather than more — “bathing more frequently can dry out your baby’s skin” — while NHS simply describes the alternative. Neither publishes a count as something to hit.</p></article>
         <article class="card"><h3>Where does the never-do list come from?</h3><p>Every item is quoted from the source that publishes it, and the list renders above the method and above every number on this page. The first item is the one both sources state in almost identical words: AAP HealthyChildren “Never leave a baby alone in the bath, even for an instant.” and NHS “Never leave your baby alone in the bath, even for a second.” Two national sources, one rule, no dissent.</p></article>
-        <article class="card"><h3>Does this page or the tool save what I type?</h3><p>No. Nothing is saved, nothing is uploaded, there is no account, and the page makes no network requests. The tool does date arithmetic in your browser from the date you enter, and it is gone when you close the tab. It does not assess your baby and it cannot tell you whether anything is normal.</p></article>
+        <article class="card"><h3>Does this page or the tool save what I type?</h3><p>No. Nothing you type is saved or uploaded, and there is no account. The tool does date arithmetic in your browser from the date you enter, and it is gone when you close the tab. It does not assess your baby and it cannot tell you whether anything is normal. The website uses Google Analytics for pageviews; it does not send the values you enter.</p></article>
       </div>
     </section>
 

@@ -9,6 +9,9 @@ Static single-page site for DadYolked.
 ## Updating the site
 Just edit `index.html`, `privacy/index.html`, `support/index.html`, or assets and push. The site updates automatically.
 
+## Website analytics
+Every HTML page loads Google Analytics 4 with measurement ID `G-6KPQ2FWWSL`. `assets/ga-events.js` sends `app_store_click` with a page/link context token only. What the tag collects is described in `docs/measurement-plan.md` and on `/privacy/`.
+
 See the live site at https://gzikry.github.io/dadyolked-site/ (temporary) or the custom domain once connected.
 
 ## App Store listing

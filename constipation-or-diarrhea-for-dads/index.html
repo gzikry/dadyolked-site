@@ -296,7 +296,19 @@ input.fnum{width:100%;background:var(--card);border:1px solid var(--line);border
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-92fba44.png">
 <link rel="manifest" href="/site.webmanifest">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6KPQ2FWWSL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6KPQ2FWWSL', {
+      anonymize_ip: true,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  </script>
+  <script src="/assets/ga-events.js" defer></script>
 <link rel="stylesheet" href="/assets/fit.css">
 </head>
 <body>
@@ -696,11 +708,10 @@ input.fnum{width:100%;background:var(--card);border:1px solid var(--line);border
         <p class="lead">A clinician asks what the nappy looked like, how often, and what else
         changed. Memory at an appointment is worse than a note made at the change. Tick the
         published descriptions that applied, fill in what you saw, and print it.</p>
-        <div class="note safe" style="margin-top:14px"><b>It stores nothing.</b> No account, no
-        cookie, no script that sends anything anywhere: the page has no form element, writes
-        nothing to your browser's storage, and makes no network request. What you type lives in
-        the page until you close it, and the only way it leaves is the print dialog you
-        open.</div>
+        <div class="note safe" style="margin-top:14px"><b>What you type stays in the tab.</b> There is no account.
+        What you tick and type into this log is not saved or uploaded, and it is gone when you close the tab.
+        The website uses Google Analytics for pageviews; it does not send the values you enter.
+        The only way those notes leave the tab is the print dialog you open.</div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px" class="cd-log-wrap">
           <div>
             <h3 style="margin:0 0 10px">Day one</h3>

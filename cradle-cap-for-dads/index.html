@@ -297,7 +297,19 @@ input.fnum{width:100%;background:var(--card);border:1px solid var(--line);border
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-92fba44.png">
 <link rel="manifest" href="/site.webmanifest">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://www.google-analytics.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6KPQ2FWWSL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-6KPQ2FWWSL', {
+      anonymize_ip: true,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+  </script>
+  <script src="/assets/ga-events.js" defer></script>
 <link rel="stylesheet" href="/assets/fit.css">
 </head>
 <body>
@@ -427,7 +439,7 @@ input.fnum{width:100%;background:var(--card);border:1px solid var(--line);border
           "name": "What does this page refuse to do?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It does not diagnose, score severity, or say what is on your baby's scalp. It does not rank the four publishers or decide which one is right. It does not print an amount, a concentration or a frequency of its own, and it does not turn four published figures into a fifth. It does not ask for an email address, set a cookie, or call a server. And it carries no app-store link, per the site's standing rule. What it does is show you where four health systems stop agreeing, which is the part a summary usually loses."
+            "text": "It does not diagnose, score severity, or say what is on your baby's scalp. It does not rank the four publishers or decide which one is right. It does not print an amount, a concentration or a frequency of its own, and it does not turn four published figures into a fifth. It does not ask for an email address. The website uses Google Analytics for pageviews; it does not send anything you type on the page. And it carries no app-store link, per the site's standing rule. What it does is show you where four health systems stop agreeing, which is the part a summary usually loses."
           }
         }
       ]
@@ -749,7 +761,7 @@ input.fnum{width:100%;background:var(--card);border:1px solid var(--line);border
         <p>Two of the four print it, and both print the same reassurance in the same breath: &ldquo;hair may come away with the scales. Do not worry if this happens as it will soon grow back.&rdquo; <span class="src">Source: NHS</span> &ldquo;Don't be alarmed if your baby's hair comes off with the scales. It will grow back.&rdquo; <span class="src">Source: AAP HealthyChildren</span></p><p>The other two do not mention hair at all, which this page measured rather than assumed. So a dad who reads only those two would not know the question had been asked &mdash; and a dad who reads these two gets the answer without having to search for it.</p>
 
         <h3>What does this page refuse to do?</h3>
-        <p>It does not diagnose, score severity, or say what is on your baby's scalp. It does not rank the four publishers or decide which one is right. It does not print an amount, a concentration or a frequency of its own, and it does not turn four published figures into a fifth. It does not ask for an email address, set a cookie, or call a server. And it carries no app-store link, per the site's standing rule.</p><p>What it does is show you where four health systems stop agreeing, which is the part a summary usually loses.</p>
+        <p>It does not diagnose, score severity, or say what is on your baby's scalp. It does not rank the four publishers or decide which one is right. It does not print an amount, a concentration or a frequency of its own, and it does not turn four published figures into a fifth. It does not ask for an email address. The website uses Google Analytics for pageviews; it does not send anything you type on the page. And it carries no app-store link, per the site's standing rule.</p><p>What it does is show you where four health systems stop agreeing, which is the part a summary usually loses.</p>
 
       </div>
     </section>
