@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8" />
+<!-- google-site-verification-slot: config/site.json googleSiteVerification, or env GOOGLE_SITE_VERIFICATION. Empty writes no meta tag. -->
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta property="og:site_name" content="DadYolked">
@@ -215,10 +216,12 @@ button.pill{appearance:none;-webkit-appearance:none}
 .kicker{margin:0 0 8px;color:var(--copper-2);font-size:13px;font-weight:700;letter-spacing:0.04em;text-transform:uppercase}
 .lead{margin:0 0 18px;max-width:38rem;color:var(--text);font-size:18px}
 .hero-cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.trust{margin:14px 0 0;color:var(--paper);font-size:14px;font-weight:650;letter-spacing:0.01em;max-width:38rem}
 .fine{margin:12px 0 0;color:var(--muted);font-size:14px;max-width:38rem}
 .phone{margin:0;justify-self:center}
 .phone img{width:min(260px,72vw);height:auto}
 section{padding:64px 0}
+section.paths{padding:28px 0 8px}
   .split h2,.prose h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin:0 0 12px}
 .split p,.prose p{margin:0 0 12px;color:var(--muted)}
 .split p strong{color:var(--paper)}
@@ -257,6 +260,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 28px}
   .phone img{width:280px}
   .foot-grid{grid-template-columns:1.4fr 1fr;align-items:start}
   section{padding:88px 0}
+  section.paths{padding:36px 0 8px}
 }
 @media (max-width:859px){
   .nav-row{flex-wrap:wrap;padding:8px 0 4px}
@@ -310,10 +314,11 @@ footer{border-top:1px solid var(--line);padding:36px 0 28px}
       <div>
         <p class="kicker">For new and expecting dads</p>
         <h1>What to do on your shift.</h1>
-        <p class="lead">Today’s plan, a quick log for feeds, diapers, and sleep, and the words to use when you are not sure.</p>
+        <p class="lead">For new and expecting dads: follow the pregnancy week by week, then log feeds, diapers and sleep in one tap. Free. No account. No ads.</p>
         <div class="hero-cta">
           <a class="app-store-badge" data-app-store="home_1" data-analytics-context="home_1" data-analytics-event="app_store_click" href="https://apps.apple.com/us/app/dadyolked/id6773113095" target="_blank" rel="noopener"><img src="/assets/download-on-the-app-store-white.svg" alt="Download on the App Store" width="120" height="40"></a>
         </div>
+        <p class="trust">Free on iPhone · No ads · No account · Apple Watch</p>
         <p class="fine">Free to download. Ask DadYolked is included and stays on your phone. DadWingman is optional: $39.99/yr or $4.99/mo, with a 1-week free trial.</p>
       </div>
       <figure class="phone">
@@ -333,6 +338,13 @@ footer{border-top:1px solid var(--line);padding:36px 0 28px}
         <p>Today is the plan for the stage you are in. Under it, Feed, Sleep, and Diaper are one tap. Medicine is there too. The log is a record, not a dose.</p>
         <p>If your hands are full, you can log with Siri. DadYolked does not keep the recording. Apple may process the speech on the phone or on Apple’s servers, depending on the device.</p>
         <p>Appointments live in the app, so the pediatrician question about wet diapers is something you can look up in the parking lot. If you are still pregnant, Today follows the week. The contraction clock times labor. It does not tell you when to leave.</p>
+    </div>
+  </section>
+
+  <section class="paths" id="expecting" aria-labelledby="expecting-title">
+    <div class="wrap prose">
+      <h2 id="expecting-title">Expecting?</h2>
+      <p>Before the birth, Today follows the pregnancy week by week: what is changing, and how you can help. The kick counter, contraction timer, and hospital bag checklist are in the app. <a href="/dad-app-for-pregnancy/">Dad app for pregnancy</a>.</p>
     </div>
   </section>
 
@@ -368,6 +380,14 @@ footer{border-top:1px solid var(--line);padding:36px 0 28px}
         <p>What they can see: feeds, diapers, sleep, medicine, and growth. What stays on your phone: your Me check-in, journal, mood, and Ask DadYolked memory.</p>
         <p>The same Care screen is where you take the next stretch, when your partner needs the break and you need the baby.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="paths" id="night-shift" aria-labelledby="night-shift-title">
+    <div class="wrap prose">
+      <h2 id="night-shift-title">Sharing the night shift?</h2>
+      <p>Invite your partner and you both log feeds, sleep, and diapers through iCloud. They need DadYolked on an iPhone. They do not need DadWingman for that shared log. <a href="/shared-baby-tracker-app/">Shared baby tracker</a>.</p>
+      <p>To split who is up when, use the <a href="/newborn-night-shift-schedule/">newborn night shift schedule</a>.</p>
     </div>
   </section>
 
